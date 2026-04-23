@@ -1,0 +1,123 @@
+/* Fondo general y tipografía */
+body {
+    background: linear-gradient(135deg, #0a0f2a, #1a1f3a);
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1e2a5e, #0f172a);
+    border-bottom: 5px solid #00a8ff;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #ffcc00;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #e0e0ff;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #ffb347;
+    background: linear-gradient(45deg, #ffb347, #ff6b6b);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ff9f2e, #ff4f4f);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+}
+
+.servicios {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #11172b;
+}
+
+.servicios h2 {
+    color: #ffcc66;
+    font-size: 2rem;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg, #2b3b6e, #1e2a4a);
+    color: white;
+    padding: 25px 35px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+    border: 1px solid #ffcc66;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #3a4c82;
+    border-color: #ffaa33;
+}
+
+/* Sección integrantes */
+.integrantes {
+    padding: 40px 20px;
+    text-align: center;
+    background: #0b1022;
+}
+
+.integrantes h2 {
+    color: #ffb347;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.cards-integrantes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card-miembro {
+    background: #1f2a48;
+    color: #ffdd99;
+    padding: 15px 25px;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: 1px solid #ffaa55;
+    transition: 0.2s;
+}
+
+.card-miembro:hover {
+    background: #ffaa55;
+    color: #0b1022;
+    transform: scale(1.05);
+    cursor: pointer;
+}
